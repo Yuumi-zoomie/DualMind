@@ -1,0 +1,8 @@
+#dualmind .dm-box {padding:8px 4px; line-height:1.5}
+#dualmind output {display:block; padding:9px 12px; background:#488a8526; border-left:3px solid #50aa9d; overflow-wrap:anywhere}
+#dualmind small {opacity:.8;display:block;margin:8px 0}
+#dualmind details {border-top:1px solid #8885;padding:8px 0}
+#dualmind summary {cursor:pointer;font-weight:600}
+#dualmind label {display:block;margin:6px 0}
+#dualmind textarea {resize:vertical;width:100%;min-height:4em}
+#dualmind .menu_button {display:inline-block;width:auto;margin:4px;white-space:normal}
